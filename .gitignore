@@ -1,71 +1,59 @@
-# ==========================================================================
-# 1. DEPENDENCIES & PACKAGE MANAGERS
-# ==========================================================================
-# Ignores third-party packages in root, frontend, and backend folders
+# Dependencies
 node_modules/
-**/node_modules/
-jspm_packages/
-web_modules/
 
-# Package manager logs and error caches
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-
-# ==========================================================================
-# 2. ENVIRONMENT CONFIGURATIONS & SECRETS (CRITICAL)
-# ==========================================================================
-# Absolute priority: Prevents database keys, API tokens, and JWT secrets from leaking
+# Environment variables
 .env
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
-*.env
-**/.env
-**/*.env
 
-# Serverless or cloud provider credentials
-.serverless/
-.dynamodb/
-
-# ==========================================================================
-# 3. COMPILATION OUTPUTS & PRODUCTION BUILDS
-# ==========================================================================
-# Frontend distribution and build outputs (Vite, CRA, Next.js)
-dist/
-**/dist/
-build/
-**/build/
-out/
-.cache/
-
-# Testing framework coverage metrics
-coverage/
-**/coverage/
-.nyc_output/
-
-# Backend execution application log directories
+# Logs
 logs/
 *.log
-**/logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# ==========================================================================
-# 4. SYSTEM METADATA & IDE CONFIGURATIONS
-# ==========================================================================
-# Editor specific setup rules
-.vscode/
-**/ .vscode/
-.idea/
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
 
-# OS-generated thumbnail and folder view caches
+# Coverage
+coverage/
+
+# Build output
+dist/
+build/
+
+# Cache
+.cache/
+.parcel-cache/
+
+# OS files
 .DS_Store
 Thumbs.db
-ehthumbs.db
-desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+
+# MongoDB data (if stored locally)
+data/
+mongodb-data/
+
+# Nodemon
+.nodemonignore
+
+# Package lock files (optional)
+# package-lock.json
+# yarn.lock
+
+# Misc
+*.swp

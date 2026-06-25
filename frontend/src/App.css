@@ -1,0 +1,206 @@
+/* =========================
+GLOBAL
+========================= */
+
+body {
+margin: 0;
+padding: 0;
+font-family: "Segoe UI", sans-serif;
+background: #f4f7fc;
+color: #333;
+}
+
+/* =========================
+CONTAINER
+========================= */
+
+.container {
+max-width: 1100px;
+margin: 40px auto;
+padding: 30px;
+
+background: #ffffff;
+
+border-radius: 16px;
+
+box-shadow:
+0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* =========================
+HEADER
+========================= */
+
+h1 {
+text-align: center;
+margin-bottom: 30px;
+
+color: #1f2937;
+
+font-size: 32px;
+}
+
+/* =========================
+SUMMARY SECTION
+========================= */
+
+.summary {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 20px;
+flex-wrap: wrap;
+
+margin-bottom: 25px;
+}
+
+.card {
+min-width: 180px;
+
+text-align: center;
+
+padding: 15px;
+
+border-radius: 12px;
+
+font-weight: 600;
+
+box-shadow:
+0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.present-card {
+background: #ecfdf5;
+color: #047857;
+}
+
+.absent-card {
+background: #fef2f2;
+color: #b91c1c;
+}
+
+/* =========================
+BUTTONS
+========================= */
+
+button {
+border: none;
+cursor: pointer;
+font-weight: 600;
+transition: 0.25s ease;
+}
+
+.present-btn {
+background: #10b981;
+color: white;
+
+padding: 8px 14px;
+border-radius: 8px;
+}
+
+.present-btn:hover {
+background: #059669;
+}
+
+.absent-btn {
+background: #ef4444;
+color: white;
+
+padding: 8px 14px;
+border-radius: 8px;
+}
+
+.absent-btn:hover {
+background: #dc2626;
+}
+
+.reset-btn {
+background: #2563eb;
+color: white;
+
+padding: 10px 18px;
+border-radius: 8px;
+}
+
+.reset-btn:hover {
+background: #1d4ed8;
+}
+
+/* Active Selection */
+
+.active-p {
+box-shadow:
+0 0 0 3px rgba(16, 185, 129, 0.25);
+}
+
+.active-a {
+box-shadow:
+0 0 0 3px rgba(239, 68, 68, 0.25);
+}
+
+/* =========================
+TABLE
+========================= */
+
+table {
+width: 100%;
+border-collapse: collapse;
+
+overflow: hidden;
+border-radius: 12px;
+
+background: white;
+}
+
+thead {
+background: #1f2937;
+color: white;
+}
+
+th,
+td {
+padding: 14px;
+text-align: center;
+}
+
+tbody tr:nth-child(even) {
+background: #f9fafb;
+}
+
+tbody tr:hover {
+background: #eef2ff;
+}
+
+th {
+font-weight: 600;
+}
+
+/* =========================
+STATUS
+========================= */
+
+.status {
+font-weight: bold;
+}
+
+.status-p {
+color: #059669;
+}
+
+.status-a {
+color: #dc2626;
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+.summary {
+flex-direction: column;
+}
+
+table {
+font-size: 14px;
+}
+}
